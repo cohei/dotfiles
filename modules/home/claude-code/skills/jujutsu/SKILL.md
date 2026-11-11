@@ -18,6 +18,14 @@ description: Conventions for a Jujutsu (jj) repository, recognized by a `.jj` di
 
 - Open a pull request for a change with `jj pr-create <rev> --body '...'`. It pushes the change, takes the title from the first line of its description, and passes the remaining flags to `gh pr create --draft`; giving `--body` or `--body-file` is what keeps it from prompting
 
+## Megamerge
+
+- A merge commit among `@`'s ancestors is a megamerge: the user's branches merged so that they are worked on together. Work on top of it, and don't start a change from `trunk()`, even when the change is headed for a pull request against trunk
+- Once the user judges a change ready to share, move it into the megamerge rather than leaving it on top:
+  - Make it a new branch with `jj megamerge <rev>`
+  - If it serves an existing branch's purpose (a fix or addition that branch's pull request should include), `jj squash --into <rev>` that branch instead
+  - Ask the user only when the choice is open, such as when several branches could take the change
+
 ## Amending a Commit
 
 - Don't `jj edit` a finished commit to amend it: work in a fresh `jj new` working copy and `jj squash` it in. `jj describe <rev>` for a message-only change is fine
