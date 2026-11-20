@@ -14,6 +14,7 @@
 - Use half-width brackets such as `()` instead of full-width ones such as `（）`, even in Japanese text
 - Prefer citing sources with named footnotes (`[^some-name]`) over inline URLs, especially in a longer document
 - Use a real heading at the right level instead of bold text as a pseudo-heading
+- Refer to things by a name that tells what they are ("the Dependabot pull request that bumps the typos Action"), not by a meaningless key such as a pull request number, a jj change ID or a commit hash, in everything the user reads: prose, headings, tables and option labels. Names that already describe the content, such as `typos.toml`, are fine. A key appears only where a tool needs it, inside a command or as an appended URL, and the text around it still uses the name. When the same thing comes up again, shorten its name ("the annotate pull request") rather than falling back to the key
 - Invoke the `japanese-tech-writing` skill before writing more than a few paragraphs of Japanese prose (an explanation, a report, a document), not only for manuscripts
 - A document states the current situation and is updated when a fact stops being true, so leave out "last updated" lines and "as of" or "re-verified" notes; dates belong only to external historical facts. Evidence pointers (what was grepped, a log file path) are content, keep them
 
