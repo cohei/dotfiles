@@ -474,6 +474,9 @@ inconsistent, so `window--sides-check' will reset it."
   :custom
   (magit-diff-refine-hunk . 'all))
 
+(leaf majutsu
+  :ensure t)
+
 (leaf markdown-mode
   :ensure t
   :mode
