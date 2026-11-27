@@ -98,6 +98,7 @@
           "circleci *"
           "docker *"
           "gh *"
+          "stakk *"
         ];
         filesystem.allowWrite = [
           "${config.xdg.cacheHome}/cabal"
