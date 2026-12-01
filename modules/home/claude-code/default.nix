@@ -1,5 +1,4 @@
 {
-  config,
   inputs,
   pkgs,
   perSystem,
@@ -11,6 +10,7 @@
     ./claude-powerline.nix
     ./mergetool.nix
     ./notify.nix
+    ./sandbox.nix
     ./serena.nix
   ];
 
@@ -88,24 +88,6 @@
           "WebFetch(domain:wiki.nixos.org)"
           "WebSearch"
         ];
-        ask = [
-          "Bash(dangerouslyDisableSandbox:true)"
-        ];
-      };
-      sandbox = {
-        enabled = true;
-        excludedCommands = [
-          "circleci *"
-          "docker *"
-          "gh *"
-          "stakk *"
-        ];
-        filesystem.allowWrite = [
-          "${config.xdg.cacheHome}/cabal"
-          "${config.xdg.cacheHome}/nix"
-          "${config.xdg.stateHome}/cabal"
-        ];
-        network.allowUnixSockets = [ "/nix/var/nix/daemon-socket/socket" ];
       };
       statusLine = {
         type = "command";
