@@ -11,6 +11,7 @@
         "circleci *"
         "docker *"
         "gh *"
+        "jj pr-create *"
         "stakk *"
       ];
       filesystem.allowWrite = [
