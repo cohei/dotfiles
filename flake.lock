@@ -489,11 +489,11 @@
     "tinted-terminal": {
       "flake": false,
       "locked": {
-        "lastModified": 1795320414,
-        "narHash": "sha256-BC5bHU+5ZehjfpovQptErdb1LMsBJNp5p0KLrhLHsw8=",
+        "lastModified": 1795927259,
+        "narHash": "sha256-654ItrbTPA0a9Bj9bHwvqVWUieg+x5SlFFNp6DRjM3U=",
         "owner": "tinted-theming",
         "repo": "tinted-terminal",
-        "rev": "30ba2b39f6c155803208c98edf3fa4082e7c2bb1",
+        "rev": "04fabf362fcee067ddf9dac1788178e398769738",
         "type": "github"
       },
       "original": {
