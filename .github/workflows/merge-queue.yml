@@ -49,4 +49,5 @@ jobs:
       - run: gh pr merge "$NUMBER" --rebase
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
-      - run: gh pr edit "$NUMBER" --remove-label merge-when-ready
+      - if: always()
+        run: gh pr edit "$NUMBER" --remove-label merge-when-ready
