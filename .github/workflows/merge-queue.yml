@@ -17,7 +17,7 @@ permissions:
 jobs:
   rebase-and-merge:
     if: github.event.label.name == 'merge-when-ready'
-    runs-on: ubuntu-slim
+    runs-on: ubuntu-latest
     env:
       GH_REPO: ${{ github.repository }}
       GH_TOKEN: ${{ github.token }}
@@ -33,6 +33,7 @@ jobs:
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
       - name: Check
+        timeout-minutes: 30
         run: |
           # Right after the rebase, the pull request may still report the old head and its passed checks.
           until
