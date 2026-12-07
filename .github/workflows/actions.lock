@@ -6,18 +6,18 @@ workflows:
     '.github/workflows/cache.yml':
         - 'actions/checkout@v7.0.1'
         - 'cachix/cachix-action@v18'
-        - 'nixos/nix-installer-action@v1.0.0'
+        - 'nixos/nix-installer-action@v1.1.0'
     '.github/workflows/merge-queue.yml':
         - 'actions/create-github-app-token@v3.4.0'
     '.github/workflows/testing.yml':
         - 'actions/checkout@v7.0.1'
         - 'jlumbroso/free-disk-space@v2.0.0'
-        - 'nixos/nix-installer-action@v1.0.0'
+        - 'nixos/nix-installer-action@v1.1.0'
     '.github/workflows/update.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.4.0'
         - 'mic92/update-flake-inputs@v1.0.4'
-        - 'nixos/nix-installer-action@v1.0.0'
+        - 'nixos/nix-installer-action@v1.1.0'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -44,8 +44,8 @@ dependencies:
         commit: 'sha1-1e056167bd2101e587bd39deb2f64909b4759652'
         owner_id: 96200
         repo_id: 1019340564
-    'nixos/nix-installer-action@v1.0.0':
-        ref: 'v1.0.0'
-        commit: 'sha1-62c1943b776c509394b550f3f983adc14e9212d6'
+    'nixos/nix-installer-action@v1.1.0':
+        ref: 'v1.1.0'
+        commit: 'sha1-525a109640dd0e2661aece85cabc342927c86c4e'
         owner_id: 487568
         repo_id: 1140751168

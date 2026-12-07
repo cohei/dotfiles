@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           token: ${{ steps.app-token.outputs.token }} # to trigger CI on pull requests created by update-flake-inputs
-      - uses: NixOS/nix-installer-action@v1.0.0
+      - uses: NixOS/nix-installer-action@v1.1.0
       - uses: Mic92/update-flake-inputs@v1.0.4
         with:
           github-token: ${{ steps.app-token.outputs.token }}
