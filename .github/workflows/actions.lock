@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/cache.yml':
         - 'actions/checkout@v7.0.1'
-        - 'cachix/cachix-action@v17'
+        - 'cachix/cachix-action@v18'
         - 'nixos/nix-installer-action@v1.0.0'
     '.github/workflows/merge-queue.yml':
         - 'actions/create-github-app-token@v3.4.0'
@@ -29,9 +29,9 @@ dependencies:
         commit: 'sha1-f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc'
         owner_id: 44036562
         repo_id: 642580244
-    'cachix/cachix-action@v17':
-        ref: 'v17'
-        commit: 'sha1-38b082610b782e7e93e209c35fd730d399dee866'
+    'cachix/cachix-action@v18':
+        ref: 'v18'
+        commit: 'sha1-982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d'
         owner_id: 36824654
         repo_id: 211717886
     'jlumbroso/free-disk-space@v2.0.0':
