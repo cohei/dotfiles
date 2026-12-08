@@ -157,6 +157,7 @@
       # so override them with bright black (8), which stays gray on both light and dark backgrounds
       "--color 16,border:8,scrollbar:8"
     ];
+    historyWidgetOptions = [ "--no-sort" ];
   };
 
   programs.zoxide.enable = true;
