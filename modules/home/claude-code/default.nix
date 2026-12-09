@@ -10,6 +10,7 @@
     ./claude-powerline.nix
     ./mergetool.nix
     ./notify.nix
+    ./readable-code
     ./sandbox.nix
     ./serena.nix
   ];
@@ -110,7 +111,6 @@
       jujutsu = ./skills/jujutsu;
       nix = ./skills/nix;
       nixpkgs-contribution = ./skills/nixpkgs-contribution;
-      readable-code = "${inputs.ivcota-skills}/build-products/readable-code";
     };
   };
 
