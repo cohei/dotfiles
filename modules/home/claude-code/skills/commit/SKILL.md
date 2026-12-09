@@ -5,10 +5,6 @@ description: Guide for committing changes and writing commit messages. Invoke BE
 
 # Commit
 
-## Confirm Before Recording
-
-Present the drafted message and stop; when the change goes into an existing commit (`jj squash`, `git commit --amend`), present the destination commit and what goes into it. Run it only after the user approves; never draft and record in the same turn.
-
 ## Commit Message Style
 
 - Follow the language convention used in the repository; check recent commit messages to determine it
