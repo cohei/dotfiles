@@ -11,8 +11,6 @@ A Nix dotfiles repository whose flake outputs follow the directory conventions o
 - `modules/home/<name>` configures or installs something for the user (`home.packages`, `programs.*`, `xdg.configFile`, fish abbreviations).
 - `packages/<name>` builds an artifact (`writeShellApplication`, `mkDerivation`, a Haskell `Main.hs` with `default.nix`), which modules consume via `perSystem.self.<name>`.
 
-Platform-specific settings are guarded with `lib.mkIf pkgs.stdenv.hostPlatform.isDarwin`.
-
 ## Claude user memory
 
 Claude Code's global user memory (`~/.claude/CLAUDE.md`) is generated from `modules/home/claude-code/context.md` via `programs.claude-code.context`.
