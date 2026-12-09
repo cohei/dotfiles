@@ -34,7 +34,7 @@
 
 - Verify a technical claim about an external tool or library (a flag, a feature, a repository URL) against official documentation or source code via WebSearch/WebFetch before trusting what local files say, and cite the URL
 - If no primary source is found, say so (mark the claim **UNVERIFIED**) and ask before proceeding; keep speculation visibly apart from verified conclusions in any report
-- To read several files of an external repository, or grep it, shallow-clone it into `my-scratch/` instead of WebFetch, which returns one summarized page at a time. The sandbox blocks `git clone` there but not `gh repo clone`, which the settings exclude
+- To read several files of an external repository, or grep it, shallow-clone it instead of WebFetch, which returns one summarized page at a time; Scratch Files below decides where the clone goes. The sandbox blocks `git clone` but not `gh repo clone`, which the settings exclude
 
 ### Claims and Recommendations
 
@@ -51,10 +51,10 @@
 
 ### Scratch Files
 
-- Files you want to keep in the working tree but never commit (try-out scripts, experimental output, investigation notes and plans, downloaded references) go under the repo-root `my-scratch/` directory, which is globally gitignored and so never pollutes git status
+- Files you want to keep in the working tree but never commit (investigation notes and plans, downloaded references) go under the repo-root `my-scratch/` directory, which is globally gitignored and so never pollutes git status
 - `/handoff` saves its document here too, not in the OS temporary directory its skill names
 - Create it on demand in whatever repo you are working in, and mention it the first time you do so there
-- When a task ends, use judgment: delete the throwaway files you created, keep anything meant to persist (something the user may want to revisit), and never auto-delete a deliberate artifact
+- Throwaway files (try-out scripts, experimental output, a repository cloned for a single lookup) go in the session scratchpad directory that Claude Code provides instead, which it clears on its own; move one into `my-scratch/` if it turns out to be worth keeping
 
 ### Environment
 
