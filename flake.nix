@@ -2,10 +2,6 @@
   description = "My Home";
 
   inputs = {
-    anthropics-skills = {
-      url = "github:anthropics/skills";
-      flake = false;
-    };
     balanced-windows = {
       url = "github:elp-revive/balanced-windows";
       flake = false;

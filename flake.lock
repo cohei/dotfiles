@@ -1,21 +1,5 @@
 {
   "nodes": {
-    "anthropics-skills": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1796405336,
-        "narHash": "sha256-nRGOpLtU+chTbXIm5j9nKTLWFhGz4I16NF3f0GAZibU=",
-        "owner": "anthropics",
-        "repo": "skills",
-        "rev": "c82f95bc9d46711013adb11f692bcd915f559ce0",
-        "type": "github"
-      },
-      "original": {
-        "owner": "anthropics",
-        "repo": "skills",
-        "type": "github"
-      }
-    },
     "balanced-windows": {
       "flake": false,
       "locked": {
@@ -425,7 +409,6 @@
     },
     "root": {
       "inputs": {
-        "anthropics-skills": "anthropics-skills",
         "balanced-windows": "balanced-windows",
         "blueprint": "blueprint",
         "claude-code-ide": "claude-code-ide",
