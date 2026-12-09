@@ -32,6 +32,7 @@
         "claude-powerline@claude-powerline" = true;
         "claude-retrospective@bitwarden-marketplace" = true;
         "eli5@claude-community" = true;
+        "pstack@cursor-plugins" = true;
       };
       extraKnownMarketplaces = {
         bitwarden-marketplace.source = {
@@ -49,6 +50,10 @@
         claude-powerline.source = {
           source = "github";
           repo = "Owloops/claude-powerline";
+        };
+        cursor-plugins.source = {
+          source = "github";
+          repo = "cursor/plugins";
         };
       };
       modelSettings.claude-opus-5-5.effortLevel = "high";
