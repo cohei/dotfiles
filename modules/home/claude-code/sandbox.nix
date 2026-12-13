@@ -17,6 +17,7 @@
       filesystem.allowWrite = [
         "${config.xdg.cacheHome}/cabal"
         "${config.xdg.cacheHome}/nix"
+        "${config.xdg.cacheHome}/treefmt"
         "${config.xdg.stateHome}/cabal"
       ];
       network.allowUnixSockets = [ "/nix/var/nix/daemon-socket/socket" ];
