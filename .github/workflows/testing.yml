@@ -6,6 +6,13 @@ permissions:
   contents: read
 
 jobs:
+  lint:
+    if: github.event.commits[0] != null
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: NixOS/nix-installer-action@v1.1.0
+      - run: nix fmt -- --ci
   local-activate-test:
     if: github.event.commits[0] != null
     runs-on: ubuntu-latest

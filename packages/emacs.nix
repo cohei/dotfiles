@@ -11,7 +11,7 @@ in
 pkgsWithEmacsOverlay.emacsWithPackagesFromUsePackage {
   config = ../modules/home/emacs/init.el;
   override =
-    final: prev:
+    final: _prev:
     let
       packageRequiresFromFile =
         file:
