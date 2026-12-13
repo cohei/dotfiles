@@ -511,7 +511,7 @@ inconsistent, so `window--sides-check' will reset it."
   :ensure t
   :bind
   ([remap move-beginning-of-line] . mwim-beginning-of-line-or-code)
-  ([rempa move-end-of-line] . mwim-end-of-line-or-code))
+  ([remap move-end-of-line] . mwim-end-of-line-or-code))
 
 (leaf nael
   :ensure t
