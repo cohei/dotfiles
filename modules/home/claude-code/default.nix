@@ -10,6 +10,7 @@
     ./claude-powerline.nix
     ./mergetool.nix
     ./notify.nix
+    ./ponytail.nix
     ./readable-code
     ./sandbox.nix
     ./serena.nix
