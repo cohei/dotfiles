@@ -26,7 +26,7 @@ Present the drafted message and stop; when the change goes into an existing comm
 
 ### Body
 
-- Keep it minimal: carry only the core why, dropping secondary justifications and anything the reader can infer from the diff or from what the module obviously does
-- Say what the change now makes possible, not what was wrong before. Why the gain works is part of that: "`nixConfig` applies on every platform, so the container and the macOS CI job now fetch the packages instead of building them"
+- Keep it minimal: carry only the core why, dropping secondary justifications and anything the reader can infer from the diff or from what the module obviously does. When shortening, cut the background and keep the sentence that says what the change does
+- Say what the change now does, not what was wrong before, as its effect on the thing the diff changes rather than on what is built on it. Why the gain works is part of that
 - Answer what someone reading the repository alone would wonder about and the diff cannot show, such as a choice not to act
 - When the why needs unpacking, the old problem may appear, but as background after the direct trigger (what recently changed or became possible), in "recent change → old problem → now fix" order, not the reverse
