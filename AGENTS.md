@@ -1,22 +1,6 @@
 # AGENTS.md
 
-This file provides guidance to AI coding assistants when working with code in this repository.
-
-## Repository Overview
-
-This is a Nix-based dotfiles repository using the **numtide/blueprint** framework to standardize flake structure. It provides cross-platform user environment configuration via Home Manager with support for both Linux and macOS (Darwin).
-
-- **Home Manager**: Manages user environment (dotfiles, packages, application settings) on both platforms
-- **nix-darwin**: Declaratively manages macOS-specific system-level settings
-
-## Repository Layout
-
-Blueprint maps directories to flake outputs:
-
-- `flake.nix`: `outputs = inputs: inputs.blueprint { inherit inputs; }`.
-- `hosts/<host>/` → `nixosConfigurations.<host>` / `darwinConfigurations.<host>`; holds each host's `users/<user>.nix` (Home Manager) and, on macOS, `darwin-configuration.nix`.
-- `modules/home/` → `homeModules.*`; `modules/darwin/` → `darwinModules.*`.
-- `packages/` → `packages.*`.
+A Nix dotfiles repository whose flake outputs follow the directory conventions of numtide/blueprint. Home Manager configures the user environment on Linux and macOS, and nix-darwin configures macOS system settings.
 
 ## Hosts
 
@@ -24,10 +8,8 @@ Blueprint maps directories to flake outputs:
 
 ## Module vs Package
 
-- **`modules/home/<name>`**: code that *configures* the user environment (`home.packages`, `programs.*`, `xdg.configFile`, fish abbreviations, …).
-- **`packages/<name>`**: standalone derivations (`writeShellApplication`, `mkDerivation`, Haskell `Main.hs` + `default.nix`, …), consumed from modules via `perSystem.self.<name>`.
-
-Rule of thumb: if it *configures or installs* something for the user, it's a module; if it *builds* an artifact, it's a package.
+- `modules/home/<name>` configures or installs something for the user (`home.packages`, `programs.*`, `xdg.configFile`, fish abbreviations).
+- `packages/<name>` builds an artifact (`writeShellApplication`, `mkDerivation`, a Haskell `Main.hs` with `default.nix`), which modules consume via `perSystem.self.<name>`.
 
 Platform-specific settings are guarded with `lib.mkIf pkgs.stdenv.hostPlatform.isDarwin`.
 
@@ -37,10 +19,9 @@ Claude Code's global user memory (`~/.claude/CLAUDE.md`) is generated from `modu
 
 ## Commands
 
-- Apply the configuration: `nix run` (this checkout) or `nix run github:cohei/dotfiles`. Both invoke `packages/activate.nix`, which runs `darwin-rebuild switch` (macOS) or `home-manager switch` (Linux).
-- Or run those directly; use `build` instead of `switch` to test without activating (`home-manager build` / `darwin-rebuild build`).
-- Activating (`switch`, hence `nix run`) affects the whole machine: ask the user before running it, then run it yourself once confirmed. `build` needs no confirmation.
-- Isolated testing in a NixOS container: see [README.md](README.md).
+- `nix run` (this checkout) or `nix run github:cohei/dotfiles` applies the configuration through `packages/activate.nix`, which runs `darwin-rebuild switch` on macOS and `home-manager switch` on Linux.
+- Activating affects the whole machine: ask the user before running it, then run it yourself once confirmed. `build` in place of `switch` needs no confirmation.
+- Isolated testing runs in a Docker container: see [README.md](README.md).
 
 ## Change conventions
 
