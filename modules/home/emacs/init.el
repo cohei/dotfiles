@@ -664,7 +664,6 @@ inconsistent, so `window--sides-check' will reset it."
 
 (leaf tempel
   :ensure t
-  :init
   :hook
   ((conf-mode-hook prog-mode-hook text-mode-hook)
    . (lambda () (add-hook 'completion-at-point-functions #'tempel-complete -10 t))))
