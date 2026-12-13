@@ -133,9 +133,9 @@
 
   programs.fish = {
     functions = {
-      d = "if jj &> /dev/null; jj show $argv; else; git d $argv; end";
+      d = "if jj root &> /dev/null; jj show $argv; else; git d $argv; end";
       jj-pr-create = builtins.readFile ./jj-pr-create.fish;
-      s = "if jj &> /dev/null; jj status $argv; else; git s $argv; end";
+      s = "if jj root &> /dev/null; jj status $argv; else; git s $argv; end";
     };
     shellAbbrs = {
       j = "jj";
