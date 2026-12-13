@@ -25,6 +25,7 @@
     enable = true;
     package = perSystem.llm-agents.claude-code;
     context = ./context.md;
+    rules.pstack-models = ./rules/pstack-models.md;
     settings = {
       attribution.sessionUrl = false;
       enabledPlugins = {
