@@ -31,7 +31,7 @@ in
           hooks = [
             {
               type = "command";
-              command = "jq --raw-output .message | xargs -I {} claude-code-notify {}";
+              command = ''claude-code-notify "$(jq --raw-output .message)"'';
             }
           ];
         }
