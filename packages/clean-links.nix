@@ -16,9 +16,9 @@ pkgs.stdenv.mkDerivation (finalAttrs: {
     cp --recursive 'Clean Links.app' $out/Applications/
   '';
 
-  meta = with pkgs.lib; {
+  meta = {
     homepage = "https://github.com/Sh1d0w/clean-links";
-    license = licenses.mit;
-    platforms = platforms.darwin;
+    license = pkgs.lib.licenses.mit;
+    platforms = pkgs.lib.platforms.darwin;
   };
 })

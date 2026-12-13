@@ -13,10 +13,10 @@ pkgs.stdenvNoCC.mkDerivation (finalAttrs: {
 
   nativeBuildInputs = [ pkgs.installFonts ];
 
-  meta = with pkgs.lib; {
+  meta = {
     description = "Programming font mixing Hack, DejaVu Sans Mono, Rounded Mgen+ and Noto Emoji";
     homepage = "https://github.com/miiton/Cica";
-    license = licenses.ofl;
-    platforms = platforms.all;
+    license = pkgs.lib.licenses.ofl;
+    platforms = pkgs.lib.platforms.all;
   };
 })
