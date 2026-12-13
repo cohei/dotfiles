@@ -1,6 +1,6 @@
 { pkgs, pname }:
 
-pkgs.stdenv.mkDerivation (finalAttrs: {
+pkgs.stdenvNoCC.mkDerivation (finalAttrs: {
   inherit pname;
 
   version = "v1.2+13";
