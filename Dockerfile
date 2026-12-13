@@ -1,4 +1,3 @@
-# syntax=docker/dockerfile:1.7-labs
 FROM nixos/nix:2.36.0
 
 # Set lower priority to avoid conflicts with dotfiles packages
