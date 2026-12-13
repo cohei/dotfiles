@@ -92,7 +92,10 @@
           showIncludeUntracked = true;
           showPatch = true;
         };
-        user.name = "TANIGUCHI Kohei";
+        user = {
+          name = "TANIGUCHI Kohei";
+          useConfigOnly = true;
+        };
       };
     };
     gh = {
