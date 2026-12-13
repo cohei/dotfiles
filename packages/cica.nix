@@ -7,7 +7,7 @@ pkgs.stdenvNoCC.mkDerivation (finalAttrs: {
 
   src = pkgs.fetchzip {
     url = "https://github.com/miiton/Cica/releases/download/v${finalAttrs.version}/Cica_v${finalAttrs.version}.zip";
-    sha256 = "sha256-BtDnfWCfD9NE8tcWSmk8ciiInsspNPTPmAdGzpg62SM=";
+    hash = "sha256-BtDnfWCfD9NE8tcWSmk8ciiInsspNPTPmAdGzpg62SM=";
     stripRoot = false;
   };
 

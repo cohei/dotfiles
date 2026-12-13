@@ -7,7 +7,7 @@ pkgs.stdenv.mkDerivation (finalAttrs: {
 
   src = pkgs.fetchzip {
     url = "https://github.com/Sh1d0w/clean-links/releases/download/${finalAttrs.version}/Clean.Links.app.zip";
-    sha256 = "sha256-ArNT7obOvxzxzhPpvIPo/weV8opn9naojmd9L5l0Tqc=";
+    hash = "sha256-ArNT7obOvxzxzhPpvIPo/weV8opn9naojmd9L5l0Tqc=";
     stripRoot = false;
   };
 
