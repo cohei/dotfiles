@@ -33,8 +33,8 @@
   ("C-c a" . align)
   ("C-x a r" . align-regexp)
   :push
-  ((align-rules-list . '(ruby19-hash (regexp . ":\\(\s-*\\)") (modes . '(ruby-mode))))
-   (align-rules-list . '(ruby-assignment (regexp . "\\(\s-*\\)=") (modes . '(ruby-mode))))))
+  ((align-rules-list . '(ruby19-hash (regexp . ":\\(\\s-+\\)") (modes . '(ruby-mode))))
+   (align-rules-list . '(ruby-assignment (regexp . "\\(\\s-+\\)=") (modes . '(ruby-mode))))))
 
 (leaf ansi-color
   :config
