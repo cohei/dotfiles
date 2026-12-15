@@ -577,7 +577,7 @@ inconsistent, so `window--sides-check' will reset it."
 (leaf repeat-mode
   :global-minor-mode t)
 
-(leaf ruby-ts-mode
+(leaf ruby-mode
   :mode "\\.cap\\'" "\\.Brewfile\\'"
   :custom
   (ruby-insert-encoding-magic-comment . nil))
@@ -695,6 +695,7 @@ inconsistent, so `window--sides-check' will reset it."
 
 (leaf treesit
   :custom
+  (treesit-enabled-modes . t)
   (treesit-font-lock-level . 4))
 
 (leaf treesit-fold
