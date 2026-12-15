@@ -23,4 +23,5 @@ paymentRatio
   :: Double -- ^ interest
   -> Int    -- ^ number of payments
   -> Double
+paymentRatio 0 n = 1 / fromIntegral n
 paymentRatio r n = r / (1 - (1 + r) ^^ (- n))
