@@ -270,7 +270,7 @@ inconsistent, so `window--sides-check' will reset it."
 (leaf eglot
   :ensure t
   :hook
-  ((haskell-ts-mode-hook js-base-mode-hook nix-ts-mode-hook ruby-base-mode-hook scala-mode-hook sh-mode-hook yaml-ts-mode-hook) . eglot-ensure)
+  ((haskell-ts-mode-hook js-base-mode-hook nix-ts-mode-hook ruby-base-mode-hook scala-mode-hook sh-base-mode-hook yaml-ts-mode-hook) . eglot-ensure)
   :bind
   (eglot-mode-map
    ("C-c e" . 'eglot-code-actions)))
