@@ -1,4 +1,5 @@
 {-# LANGUAGE ViewPatterns #-}
+import Numeric (expm1, log1p)
 import System.Environment (getArgs)
 
 main :: IO ()
@@ -24,4 +25,5 @@ paymentRatio
   -> Int    -- ^ number of payments
   -> Double
 paymentRatio 0 n = 1 / fromIntegral n
-paymentRatio r n = r / (1 - (1 + r) ^^ (- n))
+-- 1 - (1 + r) ^^ (- n), without subtracting two numbers close to 1 when r is small
+paymentRatio r n = r / negate (expm1 (negate (fromIntegral n) * log1p r))
