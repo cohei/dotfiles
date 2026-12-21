@@ -1,4 +1,4 @@
-FROM nixos/nix:2.36.0
+FROM nixos/nix:2.36.1
 
 # Set lower priority to avoid conflicts with dotfiles packages
 RUN nix-env --set-flag priority 10 \
