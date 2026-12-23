@@ -488,11 +488,11 @@
     "tree-sitter-haskell": {
       "flake": false,
       "locked": {
-        "lastModified": 1789322667,
-        "narHash": "sha256-2WJN0epBXOg1CEAPk1Ax+TeP0W/nR4bYvPZO4PqoSMQ=",
+        "lastModified": 1797952372,
+        "narHash": "sha256-6kMghc68EGMqdQv4RIFLjGbQhqb8jKKt2o9qZu3d33Q=",
         "owner": "dschrempf",
         "repo": "tree-sitter-haskell",
-        "rev": "f3fd0ad1e47aa0ff590479afb1f3e8275e4381cb",
+        "rev": "8cc698c69668fdc74bbfa3325ed12f071737e502",
         "type": "github"
       },
       "original": {
