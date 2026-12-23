@@ -441,11 +441,11 @@
         "uv2nix": "uv2nix"
       },
       "locked": {
-        "lastModified": 1797284442,
-        "narHash": "sha256-scwfYPX+BNbWXEdqkOawM/3/uzzm20l0W1L//ctgGQc=",
+        "lastModified": 1798020805,
+        "narHash": "sha256-3ekxZPXhvI4x/oRSLQgBNejnro3rnvHsXm4j1Jay0b4=",
         "owner": "oraios",
         "repo": "serena",
-        "rev": "15c49a362957deeb31adacabe482ec1e32b1667c",
+        "rev": "4ae5e870e05804d7c05f296f199848061670bbcf",
         "type": "github"
       },
       "original": {
