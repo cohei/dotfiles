@@ -529,11 +529,11 @@
     "vercel-skills": {
       "flake": false,
       "locked": {
-        "lastModified": 1797484263,
-        "narHash": "sha256-hP0nOz+8+0mUSitm4IMroNaSDjdJkxFfe4eko9CtU8c=",
+        "lastModified": 1798007125,
+        "narHash": "sha256-KCy9dgiBi7Bi0sVlEYSzTZhrKg3Ign34QrLUkM1PJZs=",
         "owner": "vercel-labs",
         "repo": "skills",
-        "rev": "97dc068369c333513f644050f39315cb745d73d4",
+        "rev": "cf40f6eb937e8ec9212250622e95d59b276f6802",
         "type": "github"
       },
       "original": {
